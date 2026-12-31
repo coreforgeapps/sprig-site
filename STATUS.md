@@ -11,3 +11,8 @@ Public repo (github.com/topshopnation/sprig-site), serves heysprig.com. Do not p
 - Git history still contains the removed files. A history rewrite is a separate decision.
 - sprig-ios commit 02e3a54d (docs/legal-evidence) is still unpushed.
 - Source: git and grep run in this session, 2026-10-24.
+
+## 2026-12-31: new home page (Kevin's yes the same day)
+- index.html, compare, img/ and site.css replaced or added from the sprig-home project. It sells the online Sprig only and links to app.heysprig.com.
+- Kept as they were: support, contact, faq, privacy, terms, data-retention, download, switch. To go back: `git revert` this commit.
+- Source: built and pushed in this session, 2026-12-31.
